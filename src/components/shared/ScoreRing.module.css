@@ -1,0 +1,29 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.progress {
+  transition: stroke-dashoffset 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: scanIn 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.value {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+@keyframes scanIn {
+  from {
+    stroke-dashoffset: 999;
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
